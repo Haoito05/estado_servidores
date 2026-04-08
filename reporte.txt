@@ -1,2 +1,3 @@
 Estado del Servidor Central: actualizado
+Estado del Servidor Central: Apagado
 Estado del Router Principal: En linea
